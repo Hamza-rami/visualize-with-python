@@ -1,34 +1,20 @@
-# Visualize with Python 🎨
+# Python Visualization Exercises
 
-Hi! I'm **Hamza Rami**, and this is my beginner-friendly collection of **Matplotlib charts** in Python.  
-I recently spent an hour learning from **Bro Code** on YouTube, and I wanted to practice by creating examples of different chart types.
+NumPy and Matplotlib exercises for communicating data clearly.
 
-## Overview
+## Architecture and features
 
-This repository contains examples of common chart types in Matplotlib:  
+`project1.ipynb` covers line plots; `project2.ipynb` covers bars, pies, scatterplots, histograms and subplots; `project3.ipynb` adds pandas-driven categories.
 
-- **Line Chart** – Perfect for trends over time 📈  
-- **Bar Chart** – Great for comparing categories 📊  
-- **Pie Chart** – Visualizing parts of a whole 🥧  
-- **Histogram** – Understanding distributions 📉  
-- **Scatter Plot** – Showing relationships between variables 🔹  
+## Build and use
 
-## Example Charts
+Start with the first two notebooks, which have self-contained examples. `project3.ipynb` needs an unbundled `../data.csv` with a `Type1` column.
 
-Here are some example outputs (replace with your own screenshots if you have them):
+```bash
+python -m pip install jupyter numpy matplotlib pandas
+jupyter notebook
+```
 
-**Bar Chart**  
-![Bar Chart](/Screenshot%20from%202025-11-18%2004-46-14.png)  
+## Credit
 
-**Pie Chart**  
-![Pie Chart](Screenshot%20from%202025-11-18%2004-46-30.png)  
-
-**Histogram**  
-![Histogram](/Screenshot%20from%202025-11-18%2004-52-54.png)  
-
-**Scatter Plot**  
-![Scatter Plot](/Screenshot%20from%202025-11-18%2004-46-40.png)  
-
-## Installation
-
-Make sure you have Python installed. Then, install Matplotlib:
+Practice exercises inspired by Bro Code’s Python materials.
